@@ -1,6 +1,6 @@
 import os
 
-TEXT = "My 2026: five stars for the plot twists, zero stars for the protagonist, who napped through his own training montage."
+TEXT = "2026, reviewed: a low-budget sequel where the hero's superpower was almost replying to emails - critics called it 'bravely unfinished.'"
 
 
 def main():
